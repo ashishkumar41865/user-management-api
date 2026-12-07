@@ -1,4 +1,4 @@
-# Module 05: Java Web & REST API Development
+Java Web & REST API Development
 
 Spring Boot REST API for user management (CRUD) with MVC layering, JPA/Hibernate,
 bean validation and centralised error handling. Tested with JUnit/MockMvc and Postman.
